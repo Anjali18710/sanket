@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+# Secrets - never commit
+.env
+config/.env
+# Raw downloads are large and re-downloadable
+data/raw/*
+!data/raw/.gitkeep
+logs/*
+!logs/.gitkeep
+# Web
+web/node_modules/
+web/dist/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+~$*.xlsx
+
+# Re-creatable intermediate files
+data/interim/*
+!data/interim/.gitkeep
