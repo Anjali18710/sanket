@@ -15,13 +15,12 @@ Notes:
    select the Forecasts table -> Insert -> PivotTable.
 Output: excel/RBI Rate Impact Model.xlsx
 """
-import json
 
 import pandas as pd
 from openpyxl import Workbook
 from openpyxl.chart import BarChart, LineChart, Reference
 from openpyxl.formatting.rule import CellIsRule, FormulaRule
-from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 
@@ -37,7 +36,6 @@ HEAD = Font(name=F, bold=True, color="FFFFFF")
 HEAD_FILL = PatternFill("solid", fgColor="1F3A5F")
 INPUT_FILL = PatternFill("solid", fgColor="FFF2CC")
 GREEN = Font(name=F, color="008000")
-THIN = Border(bottom=Side(style="thin", color="BFBFBF"))
 TITLE = Font(name=F, bold=True, size=14)
 
 

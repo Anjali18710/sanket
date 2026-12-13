@@ -90,8 +90,6 @@ def main():
     sample = pd.concat([stratified(s[s.doc_type == "resolution"], 100),
                         stratified(s[s.doc_type == "minutes"], 100)]).sample(frac=1, random_state=SEED)
     sample["member_name"] = sample.member_name.fillna("")
-    s[["sentence_id", "meeting_no", "doc_type", "member_name", "sentence_no"]].to_csv(
-        PROCESSED / "sentence_ids.csv", index=False)
 
     out = MANUAL / "hand_labels.xlsx"
     if out.exists():

@@ -5,7 +5,7 @@ import { Gate } from '../components/Status'
 import Term from '../components/Term'
 import ToneGauge from '../components/ToneGauge'
 import Highlight from '../components/Highlight'
-import { decisionText, emi, fdInterest, fmtDate, fmtMonth, rupees, toneColor, toneWord } from '../lib/format'
+import { decisionText, fdInterest, fmtDate, fmtMonth, rupees, toneColor, toneWord } from '../lib/format'
 
 export default function Home() {
   const s = useData('summary')

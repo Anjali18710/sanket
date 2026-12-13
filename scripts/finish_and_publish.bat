@@ -19,7 +19,7 @@ popd
 
 echo [3/3] Save to GitHub ... >> %LOG%
 git add -A >> %LOG% 2>&1
-git commit -m "Analysis, database, Excel model and website" >> %LOG% 2>&1
+git commit -m "Remove unused code, files and dependencies" >> %LOG% 2>&1
 git push >> %LOG% 2>&1
 if errorlevel 1 ( echo STOPPED at git push >> %LOG% & goto :end )
 echo ALL DONE >> %LOG%

@@ -9,7 +9,6 @@ export const GLOSSARY = {
   bps: 'Basis point (bp): one hundredth of a percentage point. 50 bps = 0.50%.',
   passthrough: 'Pass-through: how much of a repo-rate change shows up in bank rates. 80% means a 1.00% repo hike raised the bank rate by about 0.80%.',
   walr: 'Weighted average lending rate (WALR): the average interest rate banks charge, weighted by loan size. "Fresh" = loans given that month; "outstanding" = all loans still being repaid.',
-  wadtdr: 'Weighted average domestic term deposit rate: the average interest rate banks pay on fixed deposits.',
   eblr: 'EBLR (external benchmark lending rate): loans whose rate is tied directly to an outside benchmark, usually the repo rate, so they reset within about 3 months. Mandatory for new floating retail loans since Oct 2019.',
   mclr: 'MCLR: an older system where a loan rate follows the bank’s own cost of funds, so it moves more slowly than the repo rate.',
   cpi: 'CPI inflation: how much the prices of a typical household basket rose compared with a year earlier. RBI’s target is 4%, with a band of 2% to 6%.',

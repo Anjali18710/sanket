@@ -6,8 +6,6 @@ export function fmtDate(iso, withDay = true) {
   return withDay ? `${d} ${MONTHS[m - 1]} ${y}` : `${MONTHS[m - 1]} ${y}`
 }
 export const fmtMonth = (iso) => fmtDate(iso, false)
-export const pct = (v, dp = 2) => (v == null ? '-' : `${Number(v).toFixed(dp)}%`)
-export const signed = (v, dp = 2) => (v == null ? '-' : `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(dp)}`)
 export const rupees = (v) =>
   v == null ? '-' : `₹${Math.round(v).toLocaleString('en-IN')}`
 export const bps = (v) => (v == null ? '-' : `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v)} bps`)
