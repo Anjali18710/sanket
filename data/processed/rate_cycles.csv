@@ -1,0 +1,7 @@
+direction,first_move,last_move,total_bps,n_moves,cycle,type,next_first_move
+-1,2016-10-04,2017-08-02,-50,2,Easing 2016-10 to 2017-08,easing,2018-06-06
+1,2018-06-06,2018-08-01,50,2,Tightening 2018-06 to 2018-08,tightening,2019-02-07
+-1,2019-02-07,2020-05-22,-250,7,Easing 2019-02 to 2020-05,easing,2022-05-04
+1,2022-05-04,2023-02-08,250,6,Tightening 2022-05 to 2023-02,tightening,2025-02-07
+-1,2025-02-07,2025-12-05,-125,4,Easing 2025-02 to 2025-12,easing,2026-10-07
+1,2026-10-07,2026-12-04,75,2,Tightening 2026-10 to 2026-12,tightening,

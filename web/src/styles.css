@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #EDF0EA;
+  --color-paper-2: #E2E7DF;
+  --color-ink: #1D2B2F;
+  --color-ink-2: #4A5A5E;
+  --color-ink-3: #7B8A8C;
+  --color-rule: #C9D1C6;
+  --color-hawk: #A8432A;
+  --color-hawk-soft: #EBD3C9;
+  --color-dove: #246A7A;
+  --color-dove-soft: #CFE1E3;
+  --color-gold: #B08A2E;
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-sans: "Public Sans", system-ui, sans-serif;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-serif); letter-spacing: -0.01em; }
+:focus-visible { outline: 2px solid var(--color-dove); outline-offset: 2px; border-radius: 2px; }
+.num { font-variant-numeric: tabular-nums; }
+.prose-col { max-width: 68ch; }
+mark.hawk { background: var(--color-hawk-soft); color: inherit; padding: 0 2px; border-radius: 2px; }
+mark.dove { background: var(--color-dove-soft); color: inherit; padding: 0 2px; border-radius: 2px; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th { text-align: left; font-weight: 600; color: var(--color-ink-2); border-bottom: 1px solid var(--color-ink); padding: 6px 8px; vertical-align: bottom; }
+table.data td { border-bottom: 1px solid var(--color-rule); padding: 6px 8px; vertical-align: top; }
+table.data td.r, table.data th.r { text-align: right; font-variant-numeric: tabular-nums; }
+input[type=number], select { background: white; border: 1px solid var(--color-rule); border-radius: 4px; padding: 6px 8px; font: inherit; }
+input[type=range] { accent-color: var(--color-ink); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

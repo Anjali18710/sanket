@@ -1,0 +1,28 @@
+{
+  "_about": "Transparent word list for scoring MPC sentences. Two parts: (1) policy phrases that point clearly one way; (2) topic x direction rules: an INFLATION word with an UP word is hawkish, an INFLATION word with a DOWN word is dovish, a GROWTH word with a DOWN word is dovish, a GROWTH word with an UP word is (mildly) hawkish. Edit this file and re-run step 12 to change the scoring.",
+  "policy_hawkish": [
+    "withdrawal of accommodation", "calibrated tightening", "tightening", "increase the policy repo rate",
+    "raise the policy repo rate", "rate hike", "vigilant", "vigil", "anchor inflation expectations",
+    "unanchor", "de-anchor", "second-round effects", "second round effects", "upside risks to inflation",
+    "inflation risks", "price stability", "durable alignment", "disinflationary stance", "remain watchful",
+    "act decisively", "rein in inflation", "above the upper tolerance", "breach", "overheating",
+    "generalised", "broad-based", "entrenched", "sticky"
+  ],
+  "policy_dovish": [
+    "accommodative", "support growth", "supporting growth", "revive growth", "revival of growth",
+    "reduce the policy repo rate", "rate cut", "policy space", "space to support", "room for",
+    "nurture", "nascent recovery", "fragile", "downside risks to growth", "output gap", "slack",
+    "mitigate the impact", "growth impulses", "growth concerns", "below the target", "benign", "muted"
+  ],
+  "topic_inflation": ["inflation", "price", "prices", "cpi", "core", "food", "vegetable", "cost", "costs", "wage"],
+  "topic_growth": ["growth", "gdp", "gva", "demand", "activity", "investment", "consumption", "output",
+                   "economy", "credit", "capacity utilisation"],
+  "up": ["rise", "rises", "rising", "rose", "increase", "increased", "increasing", "higher", "elevated",
+         "high", "pressure", "pressures", "upside", "accelerat", "firm", "firming", "strong", "stronger",
+         "robust", "resilient", "pick up", "picked up", "harden", "surge", "spike", "persist", "above",
+         "upward", "strengthen", "buoyant"],
+  "down": ["decline", "declined", "declining", "fall", "fell", "falling", "lower", "low", "moderat",
+           "ease", "eased", "easing", "soft", "subdued", "weak", "weaken", "slow", "slowdown",
+           "decelerat", "contract", "downside", "below", "slump", "dip", "downward", "sluggish"],
+  "negations": ["not", "no", "without", "unlikely", "neither", "nor", "barring"]
+}

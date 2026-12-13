@@ -1,0 +1,121 @@
+{
+  "accuracy": {
+    "n_labelled": 200,
+    "accuracy": 0.575,
+    "label_source": "labelled by an AI assistant, not yet reviewed by a person",
+    "human_reviewed": false,
+    "n_changed_in_review": null,
+    "kappa_vs_hand": 0.334,
+    "opposite_direction_rate": 0.035,
+    "missed_as_neutral_rate": 0.27,
+    "per_class": [
+      {
+        "label": "hawkish",
+        "precision": 0.61,
+        "recall": 0.49,
+        "n_hand": 55
+      },
+      {
+        "label": "dovish",
+        "precision": 0.67,
+        "recall": 0.47,
+        "n_hand": 62
+      },
+      {
+        "label": "neutral",
+        "precision": 0.52,
+        "recall": 0.71,
+        "n_hand": 83
+      }
+    ],
+    "confusion": {
+      "dovish": {
+        "dovish": 29,
+        "hawkish": 3,
+        "neutral": 11
+      },
+      "hawkish": {
+        "dovish": 4,
+        "hawkish": 27,
+        "neutral": 13
+      },
+      "neutral": {
+        "dovish": 29,
+        "hawkish": 25,
+        "neutral": 59
+      }
+    }
+  },
+  "next_decision_table": {
+    "dovish (< -0.10)": {
+      "cut": 7,
+      "hike": 0,
+      "hold": 4
+    },
+    "neutral (-0.10 to 0.10)": {
+      "cut": 4,
+      "hike": 1,
+      "hold": 22
+    },
+    "hawkish (> 0.10)": {
+      "cut": 1,
+      "hike": 9,
+      "hold": 14
+    }
+  },
+  "spearman_tone_vs_next_change": 0.647,
+  "spearman_tone_vs_same_meeting_change": 0.803,
+  "turning_points": [
+    {
+      "cycle": "Tightening 2018-06 to 2018-08",
+      "type": "tightening",
+      "tone_meeting_before": 0.12,
+      "tone_avg_2_to_4_before": 0.092,
+      "tone_shift": 0.028,
+      "shift_in_direction_of_next_cycle": true
+    },
+    {
+      "cycle": "Easing 2019-02 to 2020-05",
+      "type": "easing",
+      "tone_meeting_before": 0.007,
+      "tone_avg_2_to_4_before": 0.225,
+      "tone_shift": -0.218,
+      "shift_in_direction_of_next_cycle": true
+    },
+    {
+      "cycle": "Tightening 2022-05 to 2023-02",
+      "type": "tightening",
+      "tone_meeting_before": 0.095,
+      "tone_avg_2_to_4_before": -0.01,
+      "tone_shift": 0.106,
+      "shift_in_direction_of_next_cycle": true
+    },
+    {
+      "cycle": "Easing 2025-02 to 2025-12",
+      "type": "easing",
+      "tone_meeting_before": 0.152,
+      "tone_avg_2_to_4_before": 0.16,
+      "tone_shift": -0.009,
+      "shift_in_direction_of_next_cycle": true
+    },
+    {
+      "cycle": "Tightening 2026-10 to 2026-12",
+      "type": "tightening",
+      "tone_meeting_before": 0.2,
+      "tone_avg_2_to_4_before": 0.174,
+      "tone_shift": 0.026,
+      "shift_in_direction_of_next_cycle": true
+    }
+  ],
+  "regression_next_change_bps": {
+    "n_meetings": 62,
+    "coef_tone_bps_per_0_1": 7.5,
+    "coef_tone_95ci_per_0_1": [
+      4.5,
+      10.7
+    ],
+    "r2_stance_cpi_only": 0.236,
+    "r2_with_tone": 0.41,
+    "reading": "coefficient = extra bps of next-meeting change for a +0.1 higher tone score, holding stance and latest CPI fixed"
+  }
+}

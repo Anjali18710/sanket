@@ -43,7 +43,9 @@ def clean(s):
     s = re.sub(r"(Q[1-4]|H[12]) of the financial year", r"\1", s)
     s = re.sub(r"range between", "range of", s)
     s = re.sub(r"(\d)\s*-\s*(\d)", r"\1-\2", s)
-    s = re.sub(r"(\d+\.\d+)\s*per cent\s*(?:to|-)\s*(\d+\.\d+)\s*per cent", r"\1 to \2 per cent", s)
+    # "5.2 per cent to 4.6 per cent in H1" is a range; "6.1 per cent - 5.3 per cent in Q2" is a list
+    s = re.sub(r"(\d+\.\d+)\s*per cent\s+to\s+(\d+\.\d+)\s*per cent", r"\1 to \2 per cent", s)
+    s = re.sub(r"per cent\s+-\s+", "per cent; ", s)
     return " ".join(s.split())
 
 
@@ -94,9 +96,9 @@ def pairs(sentence, default_fy, made_on="2000-01-01"):
         found.append((m.start(), m.group(1), float(m.group(3)), float(m.group(3))))
         found.append((m.start() + 1, m.group(2), float(m.group(3)), float(m.group(3))))
     pats = [
-        rf"for\s+({FY})\s+(?:is|has)\s+(?:\w+\s+){{0,3}}?(?:retained|revised)[^.]{{0,90}}?\s+(?:at|to)\s+{VAL}(?!\s+(?:in|for)\s+(?:Q|H)[1-4])",
+        rf"for\s+({FY})\s+(?:is|has)\s+(?:\w+\s+){{0,3}}?(?:retained|revised)(?:(?!\.\s).){{0,90}}?\s+(?:at|to)\s+{VAL}(?!\s+(?:in|for)\s+(?:Q|H)[1-4])",
         rf"for\s+({FY})\s+[^.]{{0,40}}?at\s+{VAL}\s+has\s+been\s+retained",
-        rf"(?:for|in)\s+(?:the\s+)?({PER})\s+(?:is|are)\s+(?:now\s+)?(?:being\s+)?projected\s+at\s+{VAL}",
+        rf"(?:for|in)\s+(?:the\s+)?({PER})\s+(?:(?:is|are)\s+)?(?:now\s+)?(?:being\s+)?projected\s+at\s+{VAL}",
         rf"({PER})\s+(?:is|are)?\s*projected\s+at\s+{VAL}",
         rf"{VAL}\s+(?:for|in|during)\s+(?:the\s+)?({PER})",
         rf"({PER})\s*(?:,\s*)?at\s+{VAL}",
@@ -151,7 +153,7 @@ def main():
         current_var = None
         for sent in split_sents(text):
             low = sent.lower()
-            if "projected" not in low and "projection" not in low:
+            if not re.search(r"projected|projection|(?:is|are) (?:now )?revised|is retained|expected to", low):
                 current_var = variable_of(sent) or current_var
                 continue
             if BACKWARD.search(sent) or "excluding the impact of hra" in low or "core inflation" in low:
@@ -170,6 +172,11 @@ def main():
                              "source": "RBI", "source_sentence": c[:600]})
             current_var = var
     f = pd.DataFrame(rows).drop_duplicates(["meeting_no", "variable", "target_period"], keep="first")
+    # a "forecast" for a period that had already ended is an estimate, not a forecast
+    ended = f.apply(lambda r: period_ended(r.target_period.split(":")[0].replace("FY", "H2"),
+                                           r.target_period.split(":")[1], r.made_on), axis=1)
+    log.info("Dropping %d rows whose target period had already ended", int(ended.sum()))
+    f = f[~ended]
     f.to_csv(PROCESSED / "forecasts_rbi.csv", index=False)
     cov = f.groupby("variable").meeting_no.nunique().to_dict()
     log.info("RBI forecasts: %d rows; meetings covered: %s of %d", len(f), cov,

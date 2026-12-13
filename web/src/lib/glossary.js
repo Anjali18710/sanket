@@ -1,0 +1,22 @@
+// Plain-language definitions used by the <Term> tooltips across the site.
+export const GLOSSARY = {
+  repo: 'Repo rate: the interest rate at which RBI lends money overnight to banks. It is the base price of money in India; when it rises, loans usually get costlier.',
+  mpc: 'Monetary Policy Committee: six people (three from RBI including the Governor, three outside experts) who vote on the repo rate about six times a year.',
+  hawkish: 'Hawkish: worried mainly about inflation, leaning towards higher interest rates.',
+  dovish: 'Dovish: worried mainly about weak growth, leaning towards lower interest rates.',
+  stance: "Stance: RBI's own one-phrase label for its direction, e.g. 'accommodative' (leaning to cuts), 'neutral', or 'calibrated tightening' (leaning to hikes).",
+  tone: 'Tone score: (hawkish sentences − dovish sentences) ÷ all sentences in the resolution. +1 would mean every sentence was hawkish, −1 every sentence dovish.',
+  bps: 'Basis point (bp): one hundredth of a percentage point. 50 bps = 0.50%.',
+  passthrough: 'Pass-through: how much of a repo-rate change shows up in bank rates. 80% means a 1.00% repo hike raised the bank rate by about 0.80%.',
+  walr: 'Weighted average lending rate (WALR): the average interest rate banks charge, weighted by loan size. "Fresh" = loans given that month; "outstanding" = all loans still being repaid.',
+  wadtdr: 'Weighted average domestic term deposit rate: the average interest rate banks pay on fixed deposits.',
+  eblr: 'EBLR (external benchmark lending rate): loans whose rate is tied directly to an outside benchmark, usually the repo rate, so they reset within about 3 months. Mandatory for new floating retail loans since Oct 2019.',
+  mclr: 'MCLR: an older system where a loan rate follows the bank’s own cost of funds, so it moves more slowly than the repo rate.',
+  cpi: 'CPI inflation: how much the prices of a typical household basket rose compared with a year earlier. RBI’s target is 4%, with a band of 2% to 6%.',
+  gdp: 'Real GDP growth: how much more the economy produced than a year earlier, after removing the effect of price rises.',
+  mae: 'Mean absolute error: the average size of a miss, ignoring whether the forecast was too high or too low.',
+  bias: 'Bias (mean error): the average of actual − forecast. Positive means forecasts were too low on average; negative means too high.',
+  horizon: 'Horizon: how far ahead the forecast was made, counted in quarters from the quarter when it was published.',
+  spf: "Survey of Professional Forecasters: RBI's survey of 25-40 banks and research firms before each meeting. We use their median forecast.",
+  dissent: 'Dissent: a member voted against the decision, or for a different size of rate change.',
+}

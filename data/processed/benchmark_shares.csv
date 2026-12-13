@@ -1,0 +1,449 @@
+month,bank_group,benchmark,share_pct
+2019-09-01,public,Base Rate,14.38
+2019-09-01,public,MCLR,81.58
+2019-09-01,public,EBLR,0.41
+2019-09-01,public,Others,3.63
+2019-09-01,private,Base Rate,8.33
+2019-09-01,private,MCLR,86.65
+2019-09-01,private,EBLR,4.65
+2019-09-01,private,Others,0.37
+2019-09-01,foreign,Base Rate,6.78
+2019-09-01,foreign,MCLR,67.27
+2019-09-01,foreign,EBLR,25.69
+2019-09-01,foreign,Others,0.26
+2019-09-01,all_scb,Base Rate,12.33
+2019-09-01,all_scb,MCLR,82.77
+2019-09-01,all_scb,EBLR,2.35
+2019-09-01,all_scb,Others,2.55
+2019-12-01,public,Base Rate,12.66
+2019-12-01,public,MCLR,81.56
+2019-12-01,public,EBLR,2.19
+2019-12-01,public,Others,3.59
+2019-12-01,private,Base Rate,7.68
+2019-12-01,private,MCLR,81.99
+2019-12-01,private,EBLR,10.01
+2019-12-01,private,Others,0.32
+2019-12-01,foreign,Base Rate,8.29
+2019-12-01,foreign,MCLR,61.99
+2019-12-01,foreign,EBLR,29.48
+2019-12-01,foreign,Others,0.24
+2019-12-01,all_scb,Base Rate,11.05
+2019-12-01,all_scb,MCLR,81.21
+2019-12-01,all_scb,EBLR,5.21
+2019-12-01,all_scb,Others,2.53
+2020-03-01,public,Base Rate,11.96
+2020-03-01,public,MCLR,79.92
+2020-03-01,public,EBLR,4.85
+2020-03-01,public,Others,3.27
+2020-03-01,private,Base Rate,6.84
+2020-03-01,private,MCLR,76.25
+2020-03-01,private,EBLR,16.66
+2020-03-01,private,Others,0.25
+2020-03-01,foreign,Base Rate,5.22
+2020-03-01,foreign,MCLR,56.71
+2020-03-01,foreign,EBLR,37.86
+2020-03-01,foreign,Others,0.21
+2020-03-01,all_scb,Base Rate,10.29
+2020-03-01,all_scb,MCLR,78.26
+2020-03-01,all_scb,EBLR,9.15
+2020-03-01,all_scb,Others,2.3
+2020-06-01,public,Base Rate,11.48
+2020-06-01,public,MCLR,77.72
+2020-06-01,public,EBLR,7.66
+2020-06-01,public,Others,3.14
+2020-06-01,private,Base Rate,6.54
+2020-06-01,private,MCLR,71.84
+2020-06-01,private,EBLR,21.37
+2020-06-01,private,Others,0.25
+2020-06-01,foreign,Base Rate,4.46
+2020-06-01,foreign,MCLR,53.17
+2020-06-01,foreign,EBLR,42.17
+2020-06-01,foreign,Others,0.2
+2020-06-01,all_scb,Base Rate,9.87
+2020-06-01,all_scb,MCLR,75.41
+2020-06-01,all_scb,EBLR,12.5
+2020-06-01,all_scb,Others,2.22
+2020-09-01,public,Base Rate,10.63
+2020-09-01,public,MCLR,73.68
+2020-09-01,public,EBLR,12.56
+2020-09-01,public,Others,3.13
+2020-09-01,private,Base Rate,5.77
+2020-09-01,private,MCLR,64.75
+2020-09-01,private,EBLR,29.29
+2020-09-01,private,Others,0.19
+2020-09-01,foreign,Base Rate,4.01
+2020-09-01,foreign,MCLR,42.25
+2020-09-01,foreign,EBLR,53.55
+2020-09-01,foreign,Others,0.19
+2020-09-01,all_scb,Base Rate,9.02
+2020-09-01,all_scb,MCLR,70.27
+2020-09-01,all_scb,EBLR,18.52
+2020-09-01,all_scb,Others,2.19
+2020-12-01,public,Base Rate,9.7
+2020-12-01,public,MCLR,70.61
+2020-12-01,public,EBLR,16.88
+2020-12-01,public,Others,2.81
+2020-12-01,private,Base Rate,4.71
+2020-12-01,private,MCLR,56.14
+2020-12-01,private,EBLR,38.98
+2020-12-01,private,Others,0.17
+2020-12-01,foreign,Base Rate,4.02
+2020-12-01,foreign,MCLR,36.83
+2020-12-01,foreign,EBLR,58.98
+2020-12-01,foreign,Others,0.17
+2020-12-01,all_scb,Base Rate,8.05
+2020-12-01,all_scb,MCLR,65.41
+2020-12-01,all_scb,EBLR,24.59
+2020-12-01,all_scb,Others,1.95
+2021-03-01,public,Base Rate,7.84
+2021-03-01,public,MCLR,69.11
+2021-03-01,public,EBLR,20.4
+2021-03-01,public,Others,2.65
+2021-03-01,private,Base Rate,3.68
+2021-03-01,private,MCLR,50.91
+2021-03-01,private,EBLR,45.26
+2021-03-01,private,Others,0.15
+2021-03-01,foreign,Base Rate,2.66
+2021-03-01,foreign,MCLR,30.65
+2021-03-01,foreign,EBLR,66.55
+2021-03-01,foreign,Others,0.14
+2021-03-01,all_scb,Base Rate,6.39
+2021-03-01,all_scb,MCLR,62.32
+2021-03-01,all_scb,EBLR,29.51
+2021-03-01,all_scb,Others,1.78
+2021-06-01,public,Base Rate,7.72
+2021-06-01,public,MCLR,66.08
+2021-06-01,public,EBLR,23.42
+2021-06-01,public,Others,2.78
+2021-06-01,private,Base Rate,3.38
+2021-06-01,private,MCLR,46.98
+2021-06-01,private,EBLR,49.51
+2021-06-01,private,Others,0.13
+2021-06-01,foreign,Base Rate,2.65
+2021-06-01,foreign,MCLR,33.5
+2021-06-01,foreign,EBLR,63.73
+2021-06-01,foreign,Others,0.12
+2021-06-01,all_scb,Base Rate,6.16
+2021-06-01,all_scb,MCLR,58.93
+2021-06-01,all_scb,EBLR,33.07
+2021-06-01,all_scb,Others,1.84
+2021-09-01,public,Base Rate,7.28
+2021-09-01,public,MCLR,64.48
+2021-09-01,public,EBLR,25.47
+2021-09-01,public,Others,2.77
+2021-09-01,private,Base Rate,3.47
+2021-09-01,private,MCLR,43.39
+2021-09-01,private,EBLR,53.0
+2021-09-01,private,Others,0.14
+2021-09-01,foreign,Base Rate,2.01
+2021-09-01,foreign,MCLR,26.32
+2021-09-01,foreign,EBLR,71.57
+2021-09-01,foreign,Others,0.1
+2021-09-01,all_scb,Base Rate,5.88
+2021-09-01,all_scb,MCLR,56.49
+2021-09-01,all_scb,EBLR,35.8
+2021-09-01,all_scb,Others,1.83
+2021-12-01,public,Base Rate,6.78
+2021-12-01,public,MCLR,61.86
+2021-12-01,public,EBLR,28.85
+2021-12-01,public,Others,2.51
+2021-12-01,private,Base Rate,3.05
+2021-12-01,private,MCLR,39.87
+2021-12-01,private,EBLR,56.96
+2021-12-01,private,Others,0.12
+2021-12-01,foreign,Base Rate,1.73
+2021-12-01,foreign,MCLR,24.85
+2021-12-01,foreign,EBLR,73.34
+2021-12-01,foreign,Others,0.08
+2021-12-01,all_scb,Base Rate,5.41
+2021-12-01,all_scb,MCLR,53.59
+2021-12-01,all_scb,EBLR,39.35
+2021-12-01,all_scb,Others,1.65
+2022-03-01,public,Base Rate,6.12
+2022-03-01,public,MCLR,57.68
+2022-03-01,public,EBLR,33.3
+2022-03-01,public,Others,2.9
+2022-03-01,private,Base Rate,2.72
+2022-03-01,private,MCLR,33.72
+2022-03-01,private,EBLR,61.85
+2022-03-01,private,Others,1.71
+2022-03-01,foreign,Base Rate,1.19
+2022-03-01,foreign,MCLR,21.65
+2022-03-01,foreign,EBLR,75.81
+2022-03-01,foreign,Others,1.35
+2022-03-01,all_scb,Base Rate,4.84
+2022-03-01,all_scb,MCLR,48.65
+2022-03-01,all_scb,EBLR,44.05
+2022-03-01,all_scb,Others,2.46
+2022-06-01,public,Base Rate,5.45
+2022-06-01,public,MCLR,55.62
+2022-06-01,public,EBLR,36.24
+2022-06-01,public,Others,2.69
+2022-06-01,private,Base Rate,2.5
+2022-06-01,private,MCLR,31.4
+2022-06-01,private,EBLR,64.54
+2022-06-01,private,Others,1.56
+2022-06-01,foreign,Base Rate,1.0
+2022-06-01,foreign,MCLR,17.67
+2022-06-01,foreign,EBLR,80.04
+2022-06-01,foreign,Others,1.29
+2022-06-01,all_scb,Base Rate,4.35
+2022-06-01,all_scb,MCLR,46.51
+2022-06-01,all_scb,EBLR,46.87
+2022-06-01,all_scb,Others,2.27
+2022-09-01,public,Base Rate,4.79
+2022-09-01,public,MCLR,57.04
+2022-09-01,public,EBLR,35.48
+2022-09-01,public,Others,2.69
+2022-09-01,private,Base Rate,2.23
+2022-09-01,private,MCLR,29.16
+2022-09-01,private,EBLR,67.56
+2022-09-01,private,Others,1.05
+2022-09-01,foreign,Base Rate,0.92
+2022-09-01,foreign,MCLR,17.45
+2022-09-01,foreign,EBLR,78.68
+2022-09-01,foreign,Others,2.95
+2022-09-01,all_scb,Base Rate,3.81
+2022-09-01,all_scb,MCLR,46.46
+2022-09-01,all_scb,EBLR,47.59
+2022-09-01,all_scb,Others,2.14
+2022-12-01,public,Base Rate,4.27
+2022-12-01,public,MCLR,57.81
+2022-12-01,public,EBLR,35.21
+2022-12-01,public,Others,2.71
+2022-12-01,private,Base Rate,2.05
+2022-12-01,private,MCLR,26.26
+2022-12-01,private,EBLR,70.47
+2022-12-01,private,Others,1.22
+2022-12-01,foreign,Base Rate,0.8
+2022-12-01,foreign,MCLR,15.82
+2022-12-01,foreign,EBLR,81.4
+2022-12-01,foreign,Others,1.98
+2022-12-01,all_scb,Base Rate,3.43
+2022-12-01,all_scb,MCLR,46.1
+2022-12-01,all_scb,EBLR,48.28
+2022-12-01,all_scb,Others,2.19
+2023-03-01,public,Base Rate,4.07
+2023-03-01,public,MCLR,57.36
+2023-03-01,public,EBLR,36.17
+2023-03-01,public,Others,2.4
+2023-03-01,private,Base Rate,1.29
+2023-03-01,private,MCLR,24.85
+2023-03-01,private,EBLR,72.86
+2023-03-01,private,Others,1.0
+2023-03-01,foreign,Base Rate,0.36
+2023-03-01,foreign,MCLR,13.85
+2023-03-01,foreign,EBLR,84.56
+2023-03-01,foreign,Others,1.23
+2023-03-01,all_scb,Base Rate,3.05
+2023-03-01,all_scb,MCLR,45.4
+2023-03-01,all_scb,EBLR,49.64
+2023-03-01,all_scb,Others,1.91
+2023-06-01,public,Base Rate,3.78
+2023-06-01,public,MCLR,57.18
+2023-06-01,public,EBLR,36.11
+2023-06-01,public,Others,2.93
+2023-06-01,private,Base Rate,1.43
+2023-06-01,private,MCLR,24.7
+2023-06-01,private,EBLR,73.17
+2023-06-01,private,Others,0.7
+2023-06-01,foreign,Base Rate,0.19
+2023-06-01,foreign,MCLR,11.2
+2023-06-01,foreign,EBLR,87.58
+2023-06-01,foreign,Others,1.03
+2023-06-01,all_scb,Base Rate,2.88
+2023-06-01,all_scb,MCLR,44.77
+2023-06-01,all_scb,EBLR,50.23
+2023-06-01,all_scb,Others,2.12
+2023-09-01,public,Base Rate,3.61
+2023-09-01,public,MCLR,56.21
+2023-09-01,public,EBLR,37.37
+2023-09-01,public,Others,2.81
+2023-09-01,private,Base Rate,1.1
+2023-09-01,private,MCLR,18.01
+2023-09-01,private,EBLR,80.26
+2023-09-01,private,Others,0.63
+2023-09-01,foreign,Base Rate,0.17
+2023-09-01,foreign,MCLR,9.55
+2023-09-01,foreign,EBLR,88.91
+2023-09-01,foreign,Others,1.37
+2023-09-01,all_scb,Base Rate,2.54
+2023-09-01,all_scb,MCLR,40.07
+2023-09-01,all_scb,EBLR,55.46
+2023-09-01,all_scb,Others,1.93
+2023-12-01,public,Base Rate,3.38
+2023-12-01,public,MCLR,55.26
+2023-12-01,public,EBLR,38.54
+2023-12-01,public,Others,2.82
+2023-12-01,private,Base Rate,1.0
+2023-12-01,private,MCLR,16.03
+2023-12-01,private,EBLR,82.25
+2023-12-01,private,Others,0.72
+2023-12-01,foreign,Base Rate,0.16
+2023-12-01,foreign,MCLR,10.39
+2023-12-01,foreign,EBLR,88.85
+2023-12-01,foreign,Others,0.6
+2023-12-01,all_scb,Base Rate,2.37
+2023-12-01,all_scb,MCLR,38.82
+2023-12-01,all_scb,EBLR,56.87
+2023-12-01,all_scb,Others,1.94
+2024-03-01,public,Base Rate,2.92
+2024-03-01,public,MCLR,54.56
+2024-03-01,public,EBLR,39.67
+2024-03-01,public,Others,2.85
+2024-03-01,private,Base Rate,1.0
+2024-03-01,private,MCLR,15.09
+2024-03-01,private,EBLR,83.18
+2024-03-01,private,Others,0.73
+2024-03-01,foreign,Base Rate,0.13
+2024-03-01,foreign,MCLR,8.66
+2024-03-01,foreign,EBLR,90.57
+2024-03-01,foreign,Others,0.64
+2024-03-01,all_scb,Base Rate,2.16
+2024-03-01,all_scb,MCLR,39.18
+2024-03-01,all_scb,EBLR,56.63
+2024-03-01,all_scb,Others,2.03
+2024-06-01,public,Base Rate,2.42
+2024-06-01,public,MCLR,53.78
+2024-06-01,public,EBLR,40.85
+2024-06-01,public,Others,2.95
+2024-06-01,private,Base Rate,0.94
+2024-06-01,private,MCLR,14.17
+2024-06-01,private,EBLR,84.2
+2024-06-01,private,Others,0.69
+2024-06-01,foreign,Base Rate,0.11
+2024-06-01,foreign,MCLR,8.39
+2024-06-01,foreign,EBLR,90.84
+2024-06-01,foreign,Others,0.66
+2024-06-01,all_scb,Base Rate,1.82
+2024-06-01,all_scb,MCLR,38.18
+2024-06-01,all_scb,EBLR,57.94
+2024-06-01,all_scb,Others,2.06
+2024-09-01,public,Base Rate,2.22
+2024-09-01,public,MCLR,51.9
+2024-09-01,public,EBLR,42.99
+2024-09-01,public,Others,2.89
+2024-09-01,private,Base Rate,0.89
+2024-09-01,private,MCLR,13.56
+2024-09-01,private,EBLR,84.89
+2024-09-01,private,Others,0.66
+2024-09-01,foreign,Base Rate,0.1
+2024-09-01,foreign,MCLR,7.92
+2024-09-01,foreign,EBLR,91.35
+2024-09-01,foreign,Others,0.63
+2024-09-01,all_scb,Base Rate,1.68
+2024-09-01,all_scb,MCLR,36.89
+2024-09-01,all_scb,EBLR,59.41
+2024-09-01,all_scb,Others,2.02
+2024-12-01,public,Base Rate,2.05
+2024-12-01,public,MCLR,50.59
+2024-12-01,public,EBLR,44.55
+2024-12-01,public,Others,2.81
+2024-12-01,private,Base Rate,0.84
+2024-12-01,private,MCLR,12.85
+2024-12-01,private,EBLR,85.92
+2024-12-01,private,Others,0.39
+2024-12-01,foreign,Base Rate,0.1
+2024-12-01,foreign,MCLR,7.01
+2024-12-01,foreign,EBLR,92.16
+2024-12-01,foreign,Others,0.73
+2024-12-01,all_scb,Base Rate,1.56
+2024-12-01,all_scb,MCLR,35.93
+2024-12-01,all_scb,EBLR,60.62
+2024-12-01,all_scb,Others,1.89
+2025-03-01,public,Base Rate,1.82
+2025-03-01,public,MCLR,49.35
+2025-03-01,public,EBLR,45.93
+2025-03-01,public,Others,2.9
+2025-03-01,private,Base Rate,0.86
+2025-03-01,private,MCLR,11.93
+2025-03-01,private,EBLR,86.77
+2025-03-01,private,Others,0.44
+2025-03-01,foreign,Base Rate,0.08
+2025-03-01,foreign,MCLR,5.92
+2025-03-01,foreign,EBLR,93.28
+2025-03-01,foreign,Others,0.72
+2025-03-01,all_scb,Base Rate,1.43
+2025-03-01,all_scb,MCLR,34.94
+2025-03-01,all_scb,EBLR,61.66
+2025-03-01,all_scb,Others,1.97
+2025-06-01,public,Base Rate,1.6
+2025-06-01,public,MCLR,48.28
+2025-06-01,public,EBLR,47.19
+2025-06-01,public,Others,2.93
+2025-06-01,private,Base Rate,0.74
+2025-06-01,private,MCLR,10.94
+2025-06-01,private,EBLR,87.89
+2025-06-01,private,Others,0.43
+2025-06-01,foreign,Base Rate,0.07
+2025-06-01,foreign,MCLR,5.77
+2025-06-01,foreign,EBLR,93.55
+2025-06-01,foreign,Others,0.61
+2025-06-01,all_scb,Base Rate,1.25
+2025-06-01,all_scb,MCLR,33.83
+2025-06-01,all_scb,EBLR,62.95
+2025-06-01,all_scb,Others,1.97
+2025-09-01,public,Base Rate,1.47
+2025-09-01,public,MCLR,46.18
+2025-09-01,public,EBLR,49.89
+2025-09-01,public,Others,2.46
+2025-09-01,private,Base Rate,0.73
+2025-09-01,private,MCLR,10.25
+2025-09-01,private,EBLR,88.57
+2025-09-01,private,Others,0.45
+2025-09-01,foreign,Base Rate,0.06
+2025-09-01,foreign,MCLR,5.64
+2025-09-01,foreign,EBLR,93.92
+2025-09-01,foreign,Others,0.38
+2025-09-01,all_scb,Base Rate,1.17
+2025-09-01,all_scb,MCLR,32.23
+2025-09-01,all_scb,EBLR,64.92
+2025-09-01,all_scb,Others,1.68
+2025-12-01,public,Base Rate,1.31
+2025-12-01,public,MCLR,45.92
+2025-12-01,public,EBLR,50.59
+2025-12-01,public,Others,2.18
+2025-12-01,private,Base Rate,0.36
+2025-12-01,private,MCLR,9.6
+2025-12-01,private,EBLR,89.6
+2025-12-01,private,Others,0.44
+2025-12-01,foreign,Base Rate,0.06
+2025-12-01,foreign,MCLR,5.32
+2025-12-01,foreign,EBLR,94.0
+2025-12-01,foreign,Others,0.62
+2025-12-01,all_scb,Base Rate,0.94
+2025-12-01,all_scb,MCLR,31.99
+2025-12-01,all_scb,EBLR,65.54
+2025-12-01,all_scb,Others,1.53
+2026-03-01,public,Base Rate,1.19
+2026-03-01,public,MCLR,43.77
+2026-03-01,public,EBLR,52.98
+2026-03-01,public,Others,2.06
+2026-03-01,private,Base Rate,0.25
+2026-03-01,private,MCLR,8.8
+2026-03-01,private,EBLR,90.53
+2026-03-01,private,Others,0.42
+2026-03-01,foreign,Base Rate,0.05
+2026-03-01,foreign,MCLR,5.05
+2026-03-01,foreign,EBLR,94.37
+2026-03-01,foreign,Others,0.53
+2026-03-01,all_scb,Base Rate,0.82
+2026-03-01,all_scb,MCLR,30.18
+2026-03-01,all_scb,EBLR,67.57
+2026-03-01,all_scb,Others,1.43
+2026-06-01,public,Base Rate,1.1
+2026-06-01,public,MCLR,43.16
+2026-06-01,public,EBLR,53.62
+2026-06-01,public,Others,2.12
+2026-06-01,private,Base Rate,0.23
+2026-06-01,private,MCLR,8.66
+2026-06-01,private,EBLR,90.75
+2026-06-01,private,Others,0.36
+2026-06-01,foreign,Base Rate,0.04
+2026-06-01,foreign,MCLR,4.79
+2026-06-01,foreign,EBLR,94.67
+2026-06-01,foreign,Others,0.5
+2026-06-01,all_scb,Base Rate,0.75
+2026-06-01,all_scb,MCLR,29.57
+2026-06-01,all_scb,EBLR,68.24
+2026-06-01,all_scb,Others,1.44

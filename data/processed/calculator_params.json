@@ -1,0 +1,41 @@
+{
+  "horizon_months": 6,
+  "home_loan_outstanding": {
+    "low": 62.0,
+    "typical": 80.2,
+    "high": 98.4,
+    "n_cycles": 2
+  },
+  "home_loan_fresh": {
+    "low": 46.4,
+    "typical": 64.8,
+    "high": 83.2,
+    "n_cycles": 2
+  },
+  "all_loans_outstanding": {
+    "low": 44.0,
+    "typical": 58.4,
+    "high": 72.8,
+    "n_cycles": 2
+  },
+  "all_loans_fresh": {
+    "low": 56.8,
+    "typical": 65.2,
+    "high": 73.6,
+    "n_cycles": 2
+  },
+  "fd_fresh": {
+    "low": 53.6,
+    "typical": 73.0,
+    "high": 92.4,
+    "n_cycles": 2
+  },
+  "fd_outstanding": {
+    "low": 40.8,
+    "typical": 52.8,
+    "high": 64.8,
+    "n_cycles": 2
+  },
+  "note": "Share of a repo change that reached the average bank rate within 6 months of the last move, across cycles since Oct 2019 (EBLR era). Averages across banks, not any single bank.",
+  "data_through": "2026-11-01"
+}

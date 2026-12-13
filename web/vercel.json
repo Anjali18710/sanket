@@ -1,0 +1,1 @@
+{ "rewrites": [{ "source": "/((?!data/|assets/|.*\\.xlsx).*)", "destination": "/index.html" }] }
